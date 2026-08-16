@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title desc">
+  <title id="title">TWT logo</title>
+  <desc id="desc">A circular placeholder logo with the letters TWT.</desc>
+  <rect width="120" height="120" rx="24" fill="#F5F4F0"/>
+  <circle cx="60" cy="60" r="52" fill="#17191C" opacity="0.06"/>
+  <path d="M35 35h50v10H66v40h-12V45H35V35zm30 0h20v10H65v10h18v10H65v20H53V35h12z" fill="#2451C4"/>
+  <path d="M27 83h66v10H27z" fill="#17191C" opacity="0.9"/>
+</svg>
