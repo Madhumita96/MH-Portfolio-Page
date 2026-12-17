@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Madhumita Halder | Senior Technical Writer (Content Engineer)</title>
-<meta name="description" content="Senior Technical Writer (Content Engineer) with 6+ years of experience in product documentation, docs-as-code and AI-powered content for enterprise software, SaaS, BFSI and compliance products.">
+<title>Madhumita Halder | Senior Technical Writer &amp; AI Documentation Engineer</title>
+<meta name="description" content="Senior Technical Writer and AI Documentation Engineer with 6+ years of experience in product documentation, docs-as-code and AI-powered content for enterprise software, SaaS, BFSI and compliance products.">
 <meta name="theme-color" content="#FCFCFA">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Madhumita Halder | Senior Technical Writer (Content Engineer)">
+<meta property="og:title" content="Madhumita Halder | Senior Technical Writer &amp; AI Documentation Engineer">
 <meta property="og:description" content="Product documentation, docs-as-code, AI agents for documentation, and AI-searchable documentation portals.">
 <meta property="og:url" content="https://madhumita96.github.io/MH-Portfolio-Page/">
 
@@ -42,7 +42,7 @@
         <span class="doc__monogram" aria-hidden="true">MH</span>
         <img src="assets/my-image.jpg" alt="Madhumita Halder" width="120" height="120" onerror="this.remove()">
       </div>
-      <p class="eyebrow">Senior Technical Writer · Content Engineer</p>
+      <p class="eyebrow">Senior Technical Writer · AI Documentation Engineer</p>
       <h1>Madhumita Halder</h1>
       <p class="doc__sub">Product documentation, docs-as-code and AI-powered content for enterprise software, SaaS, BFSI and compliance products.</p>
     </header>
@@ -51,7 +51,7 @@
       <h2><svg class="section-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="3.5"/><path d="M4.5 20c1.5-4 5-6 7.5-6s6 2 7.5 6"/></svg><span class="num">01</span> About</h2>
       <p class="lede">I write documentation that people can follow, and build the systems that keep it accurate, searchable and current.</p>
       <p>
-        I'm a <strong>Senior Technical Writer with 6+ years of experience</strong> across enterprise software,
+        I'm a <strong>Senior Technical Writer and AI Documentation Engineer with 6+ years of experience</strong> across enterprise software,
         SaaS, BFSI and compliance products for global customers. I write topic-based, intent-based content,
         publish it through a <strong>docs-as-code pipeline</strong> (Git, pull requests, CI/CD), and structure it for
         both human readers and AI retrieval.
@@ -72,17 +72,19 @@
       <h2><svg class="section-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3.5" y="7.5" width="17" height="12" rx="1.5"/><path d="M8.5 7.5V6a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v1.5"/></svg><span class="num">02</span> Work</h2>
       <p class="section-intro">Selected projects, each with the problem, what I built, and the result.</p>
 
-      <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
-        <button class="filter-chip is-active" data-filter="all" role="tab" aria-selected="true">All</button>
-        <button class="filter-chip" data-filter="ai" role="tab" aria-selected="false">AI &amp; Automation</button>
-        <button class="filter-chip" data-filter="platform" role="tab" aria-selected="false">Content Platform</button>
-        <button class="filter-chip" data-filter="docs-as-code" role="tab" aria-selected="false">Docs-as-Code</button>
-        <button class="filter-chip" data-filter="enterprise" role="tab" aria-selected="false">Enterprise Docs</button>
-      </div>
+      <nav class="quick" id="work-quick" aria-label="Quick access to projects">
+        <a class="quick__tile" href="#proj-agents"><span class="quick__tag">AI &amp; Automation</span><strong>Multi-agent AI orchestration</strong><span>Release gaps surface earlier</span></a>
+        <a class="quick__tile" href="#proj-playwright"><span class="quick__tag">AI &amp; Automation</span><strong>Playwright MCP agent</strong><span>Fewer manual walkthroughs</span></a>
+        <a class="quick__tile" href="#proj-portal"><span class="quick__tag">Content Platform</span><strong>Documentation portal and AI search</strong><span>One hub, direct answers</span></a>
+        <a class="quick__tile" href="#proj-sso"><span class="quick__tag">Enterprise Docs</span><strong>SSO and SCIM onboarding</strong><span>Customers self-serve setup</span></a>
+        <a class="quick__tile" href="#proj-docs-as-code"><span class="quick__tag">Docs-as-Code</span><strong>Docs-as-code pipelines</strong><span>Repeatable, consistent publishing</span></a>
+        <a class="quick__tile" href="#proj-bfsi"><span class="quick__tag">BFSI</span><strong>BFSI and risk documentation</strong><span>Wells Fargo, Spotlight Award</span></a>
+        <a class="quick__tile" href="#proj-early"><span class="quick__tag">Early Career</span><strong>Manuals, APIs and editorial quality</strong><span>Elait and Embibe</span></a>
+      </nav>
 
       <div class="entry-list">
 
-        <article class="entry" data-category="ai">
+        <article class="entry" id="proj-agents" data-category="ai">
           <div class="entry__head">
             <h3>Multi-agent AI orchestration for documentation</h3>
             <span class="entry__date">SAI360 · 2026</span>
@@ -93,9 +95,10 @@
             <div><dt>What I built</dt><dd>A multi-agent orchestration in Python and OpenCode, using CLI tooling and MCP agents connected to all four tools. Every AI-assisted change is verified against the product before it is published.</dd></div>
             <div><dt>Result</dt><dd>Less manual release tracking, and documentation gaps surface earlier in the release cycle instead of at the end.</dd></div>
           </dl>
+          <a class="entry__back" href="#work-quick">↑ All projects</a>
         </article>
 
-        <article class="entry" data-category="ai">
+        <article class="entry" id="proj-playwright" data-category="ai">
           <div class="entry__head">
             <h3>Playwright MCP agent for product analysis</h3>
             <span class="entry__date">SAI360 · 2026</span>
@@ -106,9 +109,10 @@
             <div><dt>What I built</dt><dd>A Playwright MCP agent that explores how the application behaves and captures the steps needed for documentation.</dd></div>
             <div><dt>Result</dt><dd>Fewer manual product walkthroughs, and a narrower gap between work items and customer-facing content.</dd></div>
           </dl>
+          <a class="entry__back" href="#work-quick">↑ All projects</a>
         </article>
 
-        <article class="entry" data-category="platform">
+        <article class="entry" id="proj-portal" data-category="platform">
           <div class="entry__head">
             <h3>Centralized documentation portal with AI search</h3>
             <span class="entry__date">SAI360 · 2026</span>
@@ -119,9 +123,10 @@
             <div><dt>What I built</dt><dd>A single hub for release-centric online help and release notes. I then drove the setup of AI search on the portal using RAG, backed by topic-based, metadata-tagged content that is chunked for retrieval.</dd></div>
             <div><dt>Result</dt><dd>One place to look for everything about a release, and direct answers in search instead of browsing through multiple pages.</dd></div>
           </dl>
+          <a class="entry__back" href="#work-quick">↑ All projects</a>
         </article>
 
-        <article class="entry" data-category="enterprise">
+        <article class="entry" id="proj-sso" data-category="enterprise">
           <div class="entry__head">
             <h3>SSO and SCIM provisioning onboarding</h3>
             <span class="entry__date">SAI360 · 2026</span>
@@ -132,9 +137,10 @@
             <div><dt>What I built</dt><dd>Step-by-step onboarding documentation for SSO and SCIM provisioning.</dd></div>
             <div><dt>Result</dt><dd>Customers can set up identity integrations on their own.</dd></div>
           </dl>
+          <a class="entry__back" href="#work-quick">↑ All projects</a>
         </article>
 
-        <article class="entry" data-category="docs-as-code">
+        <article class="entry" id="proj-docs-as-code" data-category="docs-as-code">
           <div class="entry__head">
             <h3>Docs-as-code publishing pipelines</h3>
             <span class="entry__date">2022 – Present</span>
@@ -145,24 +151,38 @@
             <div><dt>What I built</dt><dd>At SAI360, a Markdown, Git and Azure DevOps workflow with pull-request review, build and deployment. Earlier at Fynd, structured DITA/XML topics and API references authored in Oxygen XML Author and VS Code, with Markdown-based deployment.</dd></div>
             <div><dt>Result</dt><dd>Repeatable, consistent publishing with shared terminology across product lines, and reusable structured content for developers and users.</dd></div>
           </dl>
+          <a class="entry__back" href="#work-quick">↑ All projects</a>
         </article>
 
-        <article class="entry" data-category="enterprise">
+        <article class="entry" id="proj-bfsi" data-category="bfsi">
           <div class="entry__head">
             <h3>BFSI and risk-management documentation</h3>
             <span class="entry__date">Wells Fargo · 2023 – 2026</span>
           </div>
-          <span class="entry__tag">Enterprise Docs</span>
+          <span class="entry__tag">BFSI</span>
           <dl class="case">
             <div><dt>Challenge</dt><dd>Complex financial and risk-management products with US stakeholders and several cross-functional teams to keep aligned.</dd></div>
             <div><dt>What I did</dt><dd>Led documentation for these products, served as team lead and escalation point, and ran peer reviews and mentoring for junior writers.</dd></div>
             <div><dt>Result</dt><dd>Consistent, standards-aligned content, steady multi-stakeholder delivery, and the Spotlight Award in Q2 and Q3 2024.</dd></div>
           </dl>
+          <a class="entry__back" href="#work-quick">↑ All projects</a>
+        </article>
+
+        <article class="entry" id="proj-early" data-category="early-career">
+          <div class="entry__head">
+            <h3>Manuals, API references and editorial quality</h3>
+            <span class="entry__date">Elait &amp; Embibe · 2020 – 2022</span>
+          </div>
+          <span class="entry__tag">Early Career</span>
+          <dl class="case">
+            <div><dt>Challenge</dt><dd>Product, API and marketing content had to be accurate and consistent, with input from developers, QA, business stakeholders and a team of editors.</dd></div>
+            <div><dt>What I did</dt><dd>At Elait, turned requirements into product manuals, API references, whitepapers and blog content. At Embibe, coordinated editors and writers, ran peer reviews and quality checks against Microsoft Style and AP style, and onboarded new team members.</dd></div>
+            <div><dt>Result</dt><dd>Requirements became usable guides, errors were caught before publishing, and new team members could contribute to deliverables faster.</dd></div>
+          </dl>
+          <a class="entry__back" href="#work-quick">↑ All projects</a>
         </article>
 
       </div>
-
-      <p class="filter-empty" hidden>No projects in this category yet.</p>
 
       <h3 class="subhead">Open-source contributions</h3>
       <ul class="link-list">
@@ -224,8 +244,7 @@
             <span class="entry__date">Oct 2021 – Apr 2022</span>
           </div>
           <ul>
-            <li>Turned requirements from developers, QA and business stakeholders into product, API and process documentation.</li>
-            <li>Created product manuals, API references, whitepapers and blog content for technical users and marketing.</li>
+            <li>Product, API and process documentation, plus whitepapers and blog content. See Work, Early Career.</li>
           </ul>
         </article>
 
@@ -235,8 +254,7 @@
             <span class="entry__date">Oct 2020 – Oct 2021</span>
           </div>
           <ul>
-            <li>Coordinated a team of editors and writers, and ran peer reviews and quality checks against Microsoft Style and AP style.</li>
-            <li>Trained and onboarded new team members on workflows, standards and CMS platforms.</li>
+            <li>Content team coordination, quality reviews and onboarding. See Work, Early Career.</li>
           </ul>
         </article>
       </div>
@@ -290,6 +308,11 @@
 
       <div class="contact-links">
         <a href="mailto:madhumita.sonu92@gmail.com">madhumita.sonu92@gmail.com</a>
+        <!-- ADD YOUR PHONE NUMBER HERE:
+        1. Delete the "<!--" on the first line of this block and the "-->" below.
+        2. Replace XXXXXXXXXX in href with your 10 digits (keep +91), and the XXXXX XXXXX text with the same number.
+        <a href="tel:+91XXXXXXXXXX">+91 XXXXX XXXXX</a>
+        -->
         <a href="https://www.linkedin.com/in/madhumita-halder-0a8814161/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <a href="https://github.com/Madhumita96" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>
@@ -329,27 +352,6 @@
   };
   document.addEventListener('scroll', setActive, { passive: true });
   setActive();
-
-  const chips = document.querySelectorAll('.filter-chip');
-  const entries = document.querySelectorAll('.entry[data-category]');
-  const emptyMsg = document.querySelector('.filter-empty');
-
-  chips.forEach(chip => {
-    chip.addEventListener('click', () => {
-      chips.forEach(c => { c.classList.remove('is-active'); c.setAttribute('aria-selected', 'false'); });
-      chip.classList.add('is-active');
-      chip.setAttribute('aria-selected', 'true');
-
-      const filter = chip.dataset.filter;
-      let visibleCount = 0;
-      entries.forEach(entry => {
-        const match = filter === 'all' || entry.dataset.category === filter;
-        entry.hidden = !match;
-        if (match) visibleCount++;
-      });
-      if (emptyMsg) emptyMsg.hidden = visibleCount !== 0;
-    });
-  });
 </script>
 
 </body>
