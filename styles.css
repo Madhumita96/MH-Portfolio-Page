@@ -558,31 +558,6 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
 .filter-chip:hover { transform: translateY(-1px); }
 .filter-chip.is-active { box-shadow: 0 2px 6px rgba(23, 25, 28, 0.18); }
 
-/* Project cards */
-.entry {
-  border: 1px solid var(--line);
-  background: #FFFFFF;
-  border-radius: 10px;
-  box-shadow: 0 1px 2px rgba(23, 25, 28, 0.04);
-  transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease;
-}
-.entry:hover {
-  border-color: rgba(36, 81, 196, 0.35);
-  box-shadow: 0 8px 24px -12px rgba(36, 81, 196, 0.28);
-  transform: translateY(-2px);
-}
-.entry__head h3 { font-size: 1.08rem; line-height: 1.3; }
-.entry__date { white-space: nowrap; }
-.case > div:last-child {
-  margin-top: 0.1rem;
-  padding: 0.65rem 0.85rem;
-  background: rgba(36, 81, 196, 0.06);
-  border-left: 3px solid var(--blue);
-  border-radius: 0 6px 6px 0;
-}
-.case > div:last-child dt { color: var(--blue); }
-.case > div:last-child dd { color: var(--ink); }
-
 /* Link lists */
 .link-list li { transition: background .15s ease; }
 .link-list li:hover { background: rgba(36, 81, 196, 0.03); }
@@ -642,70 +617,6 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
 
 
 /* =========================================================
-   QUICK ACCESS TILES (one per project)
-   ========================================================= */
-.quick {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.75rem;
-  margin: 0 0 2rem;
-}
-.quick__tile {
-  display: flex;
-  flex-direction: column;
-  gap: 0.25rem;
-  padding: 0.9rem 1rem;
-  background: #FFFFFF;
-  border: 1px solid var(--line);
-  border-radius: 10px;
-  text-decoration: none;
-  color: var(--ink);
-  transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease;
-}
-.quick__tile:hover,
-.quick__tile:focus-visible {
-  border-color: rgba(36, 81, 196, 0.45);
-  box-shadow: 0 8px 20px -12px rgba(36, 81, 196, 0.35);
-  transform: translateY(-2px);
-}
-.quick__tile strong { font-family: var(--font-display); font-size: 0.98rem; line-height: 1.3; font-weight: 600; }
-.quick__tile > span:last-child { font-size: 0.85rem; color: var(--slate); }
-.quick__tile > span:last-child::after { content: " \2193"; color: var(--blue); }
-.quick__tag {
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-  color: var(--blue);
-}
-.quick__tile:last-child:nth-child(odd) { grid-column: 1 / -1; }
-
-/* Target card highlight and back link */
-.entry { scroll-margin-top: 1.5rem; }
-.entry:target {
-  border-color: var(--blue);
-  box-shadow: 0 0 0 3px rgba(36, 81, 196, 0.14), 0 8px 24px -12px rgba(36, 81, 196, 0.3);
-}
-.entry__back {
-  display: inline-block;
-  margin-top: 0.9rem;
-  font-family: var(--font-mono);
-  font-size: 0.78rem;
-  color: var(--slate);
-  text-decoration: none;
-}
-.entry__back:hover { color: var(--blue); }
-#work-quick { scroll-margin-top: 1.5rem; }
-
-@media (max-width: 560px) {
-  .quick { grid-template-columns: 1fr; }
-}
-@media print {
-  .quick, .entry__back { display: none !important; }
-}
-
-
-/* =========================================================
    EXPERIENCE HIGHLIGHTS
    ========================================================= */
 .strengths {
@@ -719,13 +630,19 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
   flex-direction: column;
   gap: 0.3rem;
   padding: 0.95rem 1.05rem;
-  background: #FFFFFF;
+  background: var(--paper-raised);
   border: 1px solid var(--line);
-  border-top: 3px solid var(--blue);
-  border-radius: 10px;
+  border-radius: 8px;
 }
-.strength strong { font-family: var(--font-display); font-size: 1rem; font-weight: 600; }
-.strength span { font-size: 0.88rem; color: #3D4046; line-height: 1.5; }
+.strength strong {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--blue);
+}
+.strength span { font-size: 0.9rem; color: var(--ink); line-height: 1.5; }
 
 .role__tagline {
   margin: 0.35rem 0 0.2rem;
